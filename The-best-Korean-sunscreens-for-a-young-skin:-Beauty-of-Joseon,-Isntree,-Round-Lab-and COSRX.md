@@ -1,0 +1,31 @@
+
+<img width="826" alt="Screenshot 2024-03-17 at 15 16 35" src="https://github.com/skincareguide/skincaretips/assets/160127882/0fe5c10a-5e82-4db9-8488-7aaa5203b647">
+
+[Photo credits](https://www.freepik.com/free-photo/suntan-lotion-woman-s-arm-sun-shape_11599249.htm#fromView=search&page=2&position=16&uuid=2dec3906-e37d-4e1f-a44d-3682e127e9f5)
+
+When it comes to skincare, no matter how many steps you add to your routine, if you skip the Sunscreen step you are skipping the chance for a glowy, healthy and younger skin. Koreans know it well. Very dedicated to achieve the best results in terms of skincare, k-beauty sunscreens formulations are considered to be an excellence.
+
+K-beauty approach to Sun Protection
+
+Korean skincare places strong emphasis on the importance of adding sunscreen in our skincare routine not only to protect the skin from UV rays, in fact their formulations also include many more benefits for the skin and concerns such as aging. Here some of the main key features K-beauty sunscreens formulations include:
+
+* **Wide Spectrum protection**: Sunscreens shields the skin from UVA and UVB rays. UVA rays penetrate deep into the skin and can cause skin aging. UVB rays can cause burns and damage to the skin.
+* **High Protection Levels**: The range of protection goes from SPF 30 to SPF 50+There is a difference in the level of protection for Korean Beauty, those which offer some protection are considered to be PA+ whilst those considered to be really effective are PA++++.
+* **Lightweight Texture**: Korean sunscreens are mainly known for their lightweight texture, non-greasy formulas and also because they absorb quickly without leaving sticky residues on the skin. Korean sunscreens are thought for all the types of skin.
+* **Moisture**: Korean sunscreens always include the moisturizing factor in order to maintain the right balance for the skin making sure the sunscreen application doesn't leave the skin dry.
+* **Antioxidants**: Many formulas contain different vitamins such as C and E, but also green tea or niacinamide in order to protect the skin from environmental damages. As a plus these formulations may also contain ingredients that help to soothe the skin just like centella asiatica.
+* **Innovative formulas**: Korean beauty has the most innovative formulas when it comes to sunscreens. For instance some Korean sunscreens are water drop resistant.ion: shields the skin from UVA and UVB rays. UVA rays penetrate deep into the skin and can cause skin aging. UVB rays can cause burns and damage to the skin.
+* **High Protection Levels**: The range of protection goes from SPF 30 to SPF 50+There is a difference in the level of protection for Korean Beauty, those which offer some protection are considered to be PA+ whilst those considered to be really effective are PA++++.
+* **Lightweight Texture**: Korean sunscreens are mainly known for their lightweight texture, non-greasy formulas and also because they absorb quickly without leaving sticky residues on the skin. Korean sunscreens are thought for all the types of skin.
+* **Moisture**: Korean sunscreens always include the moisturizing factor in order to maintain the right balance for the skin making sure the sunscreen application doesn't leave the skin dry.
+* **Antioxidants**: Many formulas contain different vitamins such as C and E, but also green tea or niacinamide in order to protect the skin from environmental damages. As a plus these formulations may also contain ingredients that help to soothe the skin just like centella asiatica.
+* **Innovative formulas**: Korean beauty has the most innovative formulas when it comes to sunscreens. For instance some Korean sunscreens are water drop resistant.
+
+Korean sunscreen formulas are often complex and feature innovative ingredients and technologies that provide effective sun protection while providing additional skin care benefits. Some of the most popular and innovative Korean brands are Beauty of Joseon, Isntree, Round Lab and COSRX. Let's check the differences in formulation of their sunscreens:
+
+**Beauty of Joseon Relief Sun, Rice + Probiotic**:The brand mainly focuses on keeping Korean tradition alive with their products and ingredients combined with innovative formulas. Made with rice extracts and rich in vitamins and amino acids, helps the skin to stay moisturized. Beauty of Joseon's SPF50+ PA++++ sunscreen is lightweight and creamy similar to a lightweight moisturizer, their formula is made so the skin doesn't feel sticky even after several applications. This kind of formulation makes Beauty of Joseon's sunscreen the best makeup base as well.
+**Isnetree Hyaluronic Acid Watery Sun Gel SPF:** Isntree is recognized for its commitment to using high-quality, natural ingredients in its skincare products. One of their sunscreens made it to Tiktok because of its effectiveness and formulas,the sunscreen is in fact made with 8 different kinds of Hyaluronic Acid, protects the skin from UVA and UVB rays thanks to the high SPF and PA grade. The sunscreen formula is lightweight, watery and it can be used before applying foundation on the skin.
+**RoundLab Birch Moisturizing Sunscreen:** Their sunscreens are known for their lightweight textures, non-greasy finishes, and effective sun protection.With birch extract and hyaluronic acid to keep the skin hydrated, as well as niacinamide to make it brighter and adenosine for anti-aging treatment. The lightweight sunscreen leaves a natural finish, with no white traces, and without the annoying sticky layer.
+**COSRX Aloe Soothing Sun Cream:** Mainly famous for their snail mucin, COSRX also came out with an interesting sunscreen formulated with Aloe Arborescens leaf extract, this soothing sun cream is so lightweight that it looks like a moisturizer and absorbs quickly without leaving a trace.
+
+Overall, each of these brands offers unique sunscreen options with different formulas and benefits. Whether you're looking for a mineral sunscreen for sensitive skin, a lightweight daily sunscreen with extra skin care benefits, or an oil-control sunscreen for oily skin, you'll find the right option at Beauty of Joseon, Isntree, Round Lab, or COSRX.
